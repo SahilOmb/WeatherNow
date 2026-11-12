@@ -1,5 +1,9 @@
-
-🌤️ WeatherNow
+<div align="center">
+  <h3>🌤️ WeatherNow</h3>
+  <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FSahilOmb%2FWeatherNow&label=Repo+Views&icon=cloud-lightning-rain-fill&color=%23198754&message=&style=for-the-badge&tz=Asia%2FKolkata" alt="Repo Views">
+</div>
+<br>
+<br>
 
 WeatherNow is a full-stack weather application built with a PHP/MySQL backend and a modular JavaScript/CSS3 frontend. It delivers live atmospheric metrics, historical trends, and interactive mapping through a secure, user-managed portal.
 

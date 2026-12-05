@@ -22,6 +22,19 @@ WeatherNow is a full-stack weather application built with a PHP/MySQL backend an
 • Interactive Mapping: Geographic radar maps (map.html) for real-time visual tracking of global weather conditions.
 • Premium Upgrades: Functional payment module (pay2.php) to unlock advanced, high-frequency weather layers.
 
+## 🖥️ Application Preview
+
+### Main Weather Portal
+<p align="center">
+  <img width="100%" alt="Weather Platform Main Portal" src="https://github.com/user-attachments/assets/c0f2dcc2-c75c-485a-8aff-7d11ebff51f5" />
+</p>
+
+### Analytics, Tools & Interactive Maps
+
+| Weather Tools & Conversions | Interactive Global Radar |
+| :---: | :---: |
+| <img width="100%" alt="Weather Tools & Conversion Modules" src="https://github.com/user-attachments/assets/1ab5d33d-de05-4fc3-938b-0247288b1110" /> | <img width="100%" alt="Global Weather Map View" src="https://github.com/user-attachments/assets/3db0134d-2a25-425f-b4cb-c8a00cdfb0c1" /> |
+
 📂 Project Structure
 
 ```text

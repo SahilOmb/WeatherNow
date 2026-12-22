@@ -1,7 +1,7 @@
 <?php
 $servername = "localhost";
-$username = "root";
-$password = "zxcvbnm$15092003";
+$username = "xxxx";
+$password = "xxxxxxxxxxxxxxxx";
 $dbname = "users";
 
 // Create connection

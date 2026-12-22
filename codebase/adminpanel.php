@@ -1,9 +1,9 @@
 <?php
 // Database configuration
 $servername = "localhost";
-$username = "root";
-$password = "zxcvbnm$15092003";
-$dbname = "users";
+$username = "xxxxx";
+$password = "your passowrd";
+$dbname = "xxxxx";
 
 
 

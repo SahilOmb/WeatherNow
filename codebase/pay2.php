@@ -1,7 +1,7 @@
 <?php
 $db_server = "localhost";
 $db_user = "root";
-$db_password = "zxcvbnm$15092003";
+$db_password = "xxxxxxxxxxxxxxxx";
 $db_name = "users";
 $conn = mysqli_connect($db_server, $db_user, $db_password, $db_name);
 
